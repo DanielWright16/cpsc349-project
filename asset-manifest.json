@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/DanielWright16/cpsc349-project/static/css/main.99b3bb02.css",
-    "main.js": "/DanielWright16/cpsc349-project/static/js/main.0e81dec1.js",
-    "index.html": "/DanielWright16/cpsc349-project/index.html",
-    "main.99b3bb02.css.map": "/DanielWright16/cpsc349-project/static/css/main.99b3bb02.css.map",
-    "main.0e81dec1.js.map": "/DanielWright16/cpsc349-project/static/js/main.0e81dec1.js.map"
+    "main.css": "/cpsc349-project/static/css/main.99b3bb02.css",
+    "main.js": "/cpsc349-project/static/js/main.0e81dec1.js",
+    "index.html": "/cpsc349-project/index.html",
+    "main.99b3bb02.css.map": "/cpsc349-project/static/css/main.99b3bb02.css.map",
+    "main.0e81dec1.js.map": "/cpsc349-project/static/js/main.0e81dec1.js.map"
   },
   "entrypoints": [
     "static/css/main.99b3bb02.css",
